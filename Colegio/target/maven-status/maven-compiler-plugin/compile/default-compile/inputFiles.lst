@@ -1,0 +1,13 @@
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/Database.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/MainApp.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/dao/CursoDAO.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/dao/EstudianteDAO.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/dao/ProfesorDAO.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/facade/SchoolFacade.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/Curso.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/Estudiante.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/Persona.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/Profesor.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/PromedioPonderado.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/PromedioSimple.java
+/home/Coder/NetBeansProjects/Colegio/src/main/java/com/mycompany/school/model/StrategyPromedio.java

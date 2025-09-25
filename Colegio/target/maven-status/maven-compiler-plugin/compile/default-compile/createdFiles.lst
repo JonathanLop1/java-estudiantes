@@ -1,0 +1,10 @@
+com/school/model/Persona.class
+com/mycompany/modelo/Curso.class
+com/mycompany/modelo/CursoEstudiante.class
+com/school/model/StrategyPromedio.class
+com/mycompany/modelo/Estudiante.class
+com/school/model/Profesor.class
+com/mycompany/dao/CursoDAO.class
+com/school/model/PromedioPonderado.class
+com/school/dao/ProfesorDAO.class
+com/school/ConexionBD.class
